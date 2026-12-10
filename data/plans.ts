@@ -102,7 +102,7 @@ export const allPlans: PlanData[] = [
     levelKey: "level_all",
     link: "https://www.paypal.com/ncp/payment/SAFMKVCXN34NE",
     mpLink: "https://mpago.la/2PUMTjD",
-    image: "https://res.cloudinary.com/deb7eunq3/image/upload/v1773504712/ce4b4b93-e862-4328-b2bf-f582d89b9921_gpksae.webp",
+    image: "https://res.cloudinary.com/deb7eunq3/image/upload/v1796868129/IMG_8628_r3nqrk.jpg",
     items: ["item_guide_cutting_1", "item_guide_cutting_2", "item_guide_cutting_3", "item_guide_cutting_4"]
   },
   {
