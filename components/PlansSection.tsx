@@ -29,9 +29,11 @@ const PlanCard: React.FC<{ plan: Plan; t: any; index: number; onSelect: (plan: P
       <h3 className="font-bebas text-3xl md:text-4xl leading-[0.9] tracking-wide text-white drop-shadow-md uppercase">
         {t[plan.nameKey]}
       </h3>
-      <div className="mt-2 inline-flex items-center gap-2 text-[#FFE50C] font-bebas text-lg md:text-xl tracking-widest uppercase transition-transform duration-300 group-hover:translate-x-1">
-        <span>{t.add_to_cart || "Empieza ahora"}</span>
-        <span aria-hidden="true">→</span>
+      <div className="mt-3">
+        <div className="inline-flex items-center gap-2 bg-[#FFE50C] text-black px-5 py-2 rounded-lg font-sans font-bold text-sm md:text-base tracking-tight shadow-md transition-transform duration-300 group-hover:scale-105">
+          <span>{t.add_to_cart || "Empieza ahora"}</span>
+          <span aria-hidden="true">→</span>
+        </div>
       </div>
     </div>
   </motion.div>
