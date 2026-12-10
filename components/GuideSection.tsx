@@ -15,7 +15,7 @@ const GuideCard: React.FC<{ guide: Guide; t: any; index: number; onSelect: (guid
         whileHover={{ y: -8, scale: 1.01 }}
         whileTap={{ scale: 0.98 }}
         onClick={() => onSelect(guide)}
-        className="relative flex flex-col pt-6 pb-6 px-6 overflow-hidden group shadow-2xl cursor-pointer w-full bg-[#0a0a0a]"
+        className="relative flex flex-col pt-6 pb-6 px-6 rounded-2xl overflow-hidden group shadow-2xl cursor-pointer w-full bg-[#0a0a0a]"
         style={{ aspectRatio: '3/4' }}
     >
         {/* Full-bleed background image */}
@@ -33,8 +33,8 @@ const GuideCard: React.FC<{ guide: Guide; t: any; index: number; onSelect: (guid
 
         {/* Content locked to bottom */}
         <div className="relative z-10 flex flex-col justify-end text-white text-left">
-            <span className="text-[#FFE50C] font-bold uppercase text-[10px] tracking-[0.2em] mb-1.5 block">
-                E-BOOK NUTRICIONAL
+            <span className="text-[#FFE50C] font-semibold text-xs tracking-tight mb-1 block">
+                E-book nutricional
             </span>
             <h3 className="font-bebas text-3xl md:text-4xl leading-[0.9] tracking-wide text-white drop-shadow-md uppercase">
                 {t[guide.nameKey]}

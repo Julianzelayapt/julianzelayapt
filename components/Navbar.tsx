@@ -62,16 +62,16 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, t }) => {
                   className="w-10 h-10 object-contain transition-all duration-300 invert"
                 />
               </div>
-              <span className="font-bebas uppercase text-2xl md:text-3xl tracking-wide transition-colors duration-300 text-white translate-y-0.5">
-                JULIAN ZELAYA PT
+              <span className="font-sans font-bold text-base sm:text-lg tracking-[-0.02em] transition-colors duration-300 text-white">
+                Julian Zelaya PT
               </span>
             </div>
 
             <div className="hidden md:flex items-center space-x-8">
-              <button onClick={() => scrollTo('knowledge')} className={`font-bebas text-xl md:text-2xl hover:text-[#FFE50C] transition-colors uppercase tracking-wide hover:scale-105 transform duration-200 ${!isScrolled ? 'text-white' : 'text-[var(--ios-text)]'}`}>{t.nav_method}</button>
-              <button onClick={() => scrollTo('coaching')} className={`font-bebas text-xl md:text-2xl hover:text-[#FFE50C] transition-colors uppercase tracking-wide hover:scale-105 transform duration-200 ${!isScrolled ? 'text-white' : 'text-[var(--ios-text)]'}`}>{t.nav_coaching}</button>
-              <button onClick={() => scrollTo('plans')} className={`font-bebas text-xl md:text-2xl hover:text-[#FFE50C] transition-colors uppercase tracking-wide hover:scale-105 transform duration-200 ${!isScrolled ? 'text-white' : 'text-[var(--ios-text)]'}`}>{t.nav_plans}</button>
-              <button onClick={() => scrollTo('guide')} className={`font-bebas text-xl md:text-2xl hover:text-[#FFE50C] transition-colors uppercase tracking-wide hover:scale-105 transform duration-200 ${!isScrolled ? 'text-white' : 'text-[var(--ios-text)]'}`}>{t.nav_guide}</button>
+              <button onClick={() => scrollTo('knowledge')} className={`font-sans font-semibold text-sm tracking-tight hover:text-[#FFE50C] transition-colors hover:scale-105 transform duration-200 ${!isScrolled ? 'text-white' : 'text-[var(--ios-text)]'}`}>{t.nav_method}</button>
+              <button onClick={() => scrollTo('coaching')} className={`font-sans font-semibold text-sm tracking-tight hover:text-[#FFE50C] transition-colors hover:scale-105 transform duration-200 ${!isScrolled ? 'text-white' : 'text-[var(--ios-text)]'}`}>{t.nav_coaching}</button>
+              <button onClick={() => scrollTo('plans')} className={`font-sans font-semibold text-sm tracking-tight hover:text-[#FFE50C] transition-colors hover:scale-105 transform duration-200 ${!isScrolled ? 'text-white' : 'text-[var(--ios-text)]'}`}>{t.nav_plans}</button>
+              <button onClick={() => scrollTo('guide')} className={`font-sans font-semibold text-sm tracking-tight hover:text-[#FFE50C] transition-colors hover:scale-105 transform duration-200 ${!isScrolled ? 'text-white' : 'text-[var(--ios-text)]'}`}>{t.nav_guide}</button>
 
             </div>
 

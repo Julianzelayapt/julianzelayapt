@@ -73,7 +73,7 @@ const Hero: React.FC<{ t: any }> = ({ t }) => {
                 whileHover={{ scale: 1.06, y: -3 }}
                 whileTap={{ scale: 0.94 }}
                 onClick={() => scrollTo('coaching')}
-                className="font-bebas w-full sm:w-auto bg-[#FFE50C] text-black px-8 md:px-12 py-3 md:py-4 rounded-ios text-xl md:text-2xl uppercase tracking-wide premium-btn shadow-2xl"
+                className="font-sans font-bold w-full sm:w-auto bg-[#FFE50C] text-black px-8 md:px-10 py-3.5 md:py-4 rounded-ios text-base md:text-lg tracking-tight premium-btn shadow-2xl"
               >
                 {t.hero_btn_1}
               </motion.button>
@@ -81,7 +81,7 @@ const Hero: React.FC<{ t: any }> = ({ t }) => {
                 whileHover={{ scale: 1.06, y: -3 }}
                 whileTap={{ scale: 0.94 }}
                 onClick={() => scrollTo('plans')}
-                className="font-bebas w-full sm:w-auto px-8 md:px-12 py-3 md:py-4 rounded-ios text-xl md:text-2xl uppercase tracking-wide text-white border-2 border-white/30 bg-white/10 backdrop-blur-md hover:bg-white/20 transition-all duration-300 shadow-2xl hover:border-[#FFE50C]"
+                className="font-sans font-bold w-full sm:w-auto px-8 md:px-10 py-3.5 md:py-4 rounded-ios text-base md:text-lg tracking-tight text-white border-2 border-white/30 bg-white/10 backdrop-blur-md hover:bg-white/20 transition-all duration-300 shadow-2xl hover:border-[#FFE50C]"
               >
                 {t.hero_btn_2}
               </motion.button>

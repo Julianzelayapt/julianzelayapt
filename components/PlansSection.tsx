@@ -15,7 +15,7 @@ const PlanCard: React.FC<{ plan: Plan; t: any; index: number; onSelect: (plan: P
     whileHover={{ y: -8, scale: 1.01 }}
     whileTap={{ scale: 0.98 }}
     onClick={() => onSelect(plan)}
-    className="relative flex flex-col pt-6 pb-6 px-6 overflow-hidden group h-[480px] cursor-pointer max-w-sm mx-auto w-full bg-[#0a0a0a]"
+    className="relative flex flex-col pt-6 pb-6 px-6 rounded-2xl overflow-hidden group h-[480px] cursor-pointer max-w-sm mx-auto w-full bg-[#0a0a0a]"
   >
     {/* Background Image */}
     <div className="absolute inset-0 z-0">
