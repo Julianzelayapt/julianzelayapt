@@ -181,7 +181,7 @@ const CoachingSection: React.FC<{ t: any }> = ({ t }) => {
                  <div className="relative group p-2 md:p-4 bg-zinc-900/50 border border-zinc-500/20 rounded-none shadow-[0_20px_50px_rgba(0,0,0,0.5)] overflow-hidden transition-all duration-500 hover:border-[#FFE50C]/50">
                     {/* AQUI VA LA IMAGEN DE LA APP */}
                     <img
-                      src="https://res.cloudinary.com/deb7eunq3/image/upload/q_auto/f_auto/v1775058965/rutina_y_dieta_ek42vi.webp"
+                      src="https://res.cloudinary.com/deb7eunq3/image/upload/v1796867812/app_upgyep.jpg"
                       alt="App Experience"
                       loading="lazy"
                       className="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-700"
