@@ -33,7 +33,7 @@ const KnowledgeSection: React.FC<{ t: any }> = ({ t }) => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="font-bebas text-6xl md:text-7xl lg:text-[90px] text-[var(--ios-text)] mb-8 tracking-wide uppercase leading-[0.85]"
+            className="font-bebas text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-[var(--ios-text)] mb-8 tracking-tight uppercase leading-[0.95]"
           >
             {t.about_title}
           </motion.h2>

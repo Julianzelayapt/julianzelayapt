@@ -45,7 +45,7 @@ const CoachingSection: React.FC<{ t: any }> = ({ t }) => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.45, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-                className="font-bebas text-6xl md:text-[90px] text-[var(--ios-text)] mb-6 leading-[0.85] uppercase tracking-wide drop-shadow-sm"
+                className="font-bebas text-4xl sm:text-5xl md:text-7xl text-[var(--ios-text)] mb-6 leading-[0.95] uppercase tracking-tight drop-shadow-sm"
               >
                 {t.coaching_title}
               </motion.h2>
@@ -69,7 +69,7 @@ const CoachingSection: React.FC<{ t: any }> = ({ t }) => {
                   whileHover={{ y: -10, scale: 1.02 }}
                   className="p-10 rounded-none bg-[var(--card-bg)] border-2 border-[var(--card-border)] ios-shadow transition-all relative overflow-hidden group min-h-[500px]"
                 >
-                  <h3 className="font-bebas text-5xl md:text-6xl uppercase mb-6 tracking-wide text-[var(--ios-text)]">{t.pack_basic}</h3>
+                  <h3 className="font-bebas text-3xl sm:text-4xl md:text-5xl uppercase mb-6 tracking-tight text-[var(--ios-text)]">{t.pack_basic}</h3>
                   <ul className="space-y-4 mb-10 text-sm md:text-base font-bold text-[var(--ios-gray)] uppercase tracking-widest">
                     {[t.pack_feature_routine, t.pack_feature_nutri, t.pack_feature_wsp_1, t.pack_feature_support].map((feat, i) => (
                       <motion.li key={i} className="flex gap-2" custom={i} variants={listItemVariants} initial="hidden" whileInView="show" viewport={{ once: true }}>
@@ -108,7 +108,7 @@ const CoachingSection: React.FC<{ t: any }> = ({ t }) => {
                       {t.most_popular}
                     </motion.span>
                   </div>
-                  <h3 className="font-bebas text-5xl md:text-6xl uppercase mb-6 tracking-wide text-[#FFE50C]">{t.pack_premium}</h3>
+                  <h3 className="font-bebas text-3xl sm:text-4xl md:text-5xl uppercase mb-6 tracking-tight text-[#FFE50C]">{t.pack_premium}</h3>
                   <ul className="space-y-4 mb-10 text-sm md:text-base font-bold text-white/70 uppercase tracking-widest relative z-10">
                     {[t.pack_feature_routine, t.pack_feature_nutri, t.pack_feature_wsp_all, t.pack_feature_calls].map((feat, i) => (
                       <motion.li key={i} className="flex gap-2" custom={i} variants={listItemVariants} initial="hidden" whileInView="show" viewport={{ once: true }}>

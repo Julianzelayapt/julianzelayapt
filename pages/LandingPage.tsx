@@ -69,7 +69,7 @@ const LandingPage: React.FC<LandingPageProps> = ({ t }) => {
             whileInView={{ opacity: 1, y: 0, skewY: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.48, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-            className="font-bebas text-6xl md:text-[90px] mb-10 leading-[0.85] tracking-wide uppercase drop-shadow-md"
+            className="font-bebas text-4xl sm:text-5xl md:text-7xl mb-10 leading-[0.95] tracking-tight uppercase drop-shadow-md"
           >
             {t.cta_title}
           </motion.h2>

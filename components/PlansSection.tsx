@@ -15,24 +15,23 @@ const PlanCard: React.FC<{ plan: Plan; t: any; index: number; onSelect: (plan: P
     whileHover={{ y: -8, scale: 1.01 }}
     whileTap={{ scale: 0.98 }}
     onClick={() => onSelect(plan)}
-    className="relative flex flex-col pt-8 pb-8 px-8 overflow-hidden group h-[480px] cursor-pointer max-w-sm mx-auto w-full bg-[#0a0a0a]"
+    className="relative flex flex-col pt-6 pb-6 px-6 overflow-hidden group h-[480px] cursor-pointer max-w-sm mx-auto w-full bg-[#0a0a0a]"
   >
     {/* Background Image */}
     <div className="absolute inset-0 z-0">
       <img src={plan.image} alt={t[plan.nameKey]} loading="lazy" className="w-full h-full object-cover object-top transition-transform duration-1000 group-hover:scale-105" />
-      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+      <div className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
     </div>
 
     <div className="flex-grow"></div>
 
     <div className="relative z-10 flex flex-col justify-end text-white text-left">
-      <h3 className="font-bebas text-5xl md:text-[60px] leading-[0.85] tracking-wide mb-4 text-white drop-shadow-lg uppercase">
+      <h3 className="font-bebas text-3xl md:text-4xl leading-[0.9] tracking-wide text-white drop-shadow-md uppercase">
         {t[plan.nameKey]}
       </h3>
-      <div className="mt-6">
-        <div className="inline-block bg-[#FFE50C] text-black px-6 py-2 font-bebas text-xl md:text-2xl tracking-widest uppercase transition-all duration-300 group-hover:scale-110 shadow-lg premium-btn">
-          {t.add_to_cart || "Empieza ahora"}
-        </div>
+      <div className="mt-2 inline-flex items-center gap-2 text-[#FFE50C] font-bebas text-lg md:text-xl tracking-widest uppercase transition-transform duration-300 group-hover:translate-x-1">
+        <span>{t.add_to_cart || "Empieza ahora"}</span>
+        <span aria-hidden="true">→</span>
       </div>
     </div>
   </motion.div>
@@ -56,7 +55,7 @@ const PlansSection: React.FC<{ t: any }> = ({ t }) => {
           transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
           className="text-center mb-10"
         >
-          <h2 className="font-bebas text-6xl md:text-[90px] text-[var(--ios-text)] mb-4 tracking-wide uppercase leading-none drop-shadow-sm">{t.plans_title}</h2>
+          <h2 className="font-bebas text-4xl sm:text-5xl md:text-7xl text-[var(--ios-text)] mb-4 tracking-tight uppercase leading-none drop-shadow-sm">{t.plans_title}</h2>
         </motion.div>
 
         <div className="mb-12">

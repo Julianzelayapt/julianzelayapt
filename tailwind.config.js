@@ -31,7 +31,7 @@ export default {
             },
             fontFamily: {
                 sans: ['Inter', 'sans-serif'],
-                bebas: ['"Bebas Neue"', 'sans-serif'],
+                bebas: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
             },
             borderRadius: {
                 'ios': '14px',

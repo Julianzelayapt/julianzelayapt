@@ -16,7 +16,7 @@ const TestimonialsSection: React.FC<{ t: any }> = ({ t }) => {
           transition={{ duration: 0.6 }}
           className="text-center"
         >
-          <h3 className="font-bebas text-6xl md:text-8xl text-[var(--ios-text)] uppercase tracking-tight mb-4 drop-shadow-sm">
+          <h3 className="font-bebas text-4xl sm:text-5xl md:text-7xl text-[var(--ios-text)] uppercase tracking-tight mb-4 drop-shadow-sm">
             {t.testimonials}
           </h3>
           <p className="text-[var(--ios-text)]/60 text-base md:text-lg max-w-2xl mx-auto font-medium px-4">
@@ -60,7 +60,7 @@ const TestimonialsSection: React.FC<{ t: any }> = ({ t }) => {
                     <p className="text-[#FFE50C] font-black text-sm uppercase tracking-wider mb-1">
                       {(t as any)[traKey]}
                     </p>
-                    <h4 className="font-bebas text-4xl text-white tracking-wide uppercase mb-2">
+                    <h4 className="font-bebas text-2xl sm:text-3xl text-white tracking-tight uppercase mb-2">
                       {testimonial.name}
                     </h4>
                     <div className="flex gap-0.5 mb-3">
